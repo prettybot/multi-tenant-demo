@@ -58,5 +58,5 @@ group :test do
   gem "selenium-webdriver"
   
   # Pin minitest to compatible version with Rails 7.2
-  gem "minitest", "~> 5.20"
+  gem "minitest", "~> 6.0"
 end
