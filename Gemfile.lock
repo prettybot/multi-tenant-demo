@@ -140,7 +140,9 @@ GEM
     marcel (1.1.0)
     matrix (0.4.3)
     mini_mime (1.1.5)
-    minitest (5.27.0)
+    minitest (6.0.5)
+      drb (~> 2.0)
+      prism (~> 1.5)
     msgpack (1.8.0)
     mysql2 (0.5.7)
       bigdecimal
@@ -330,7 +332,7 @@ DEPENDENCIES
   importmap-rails
   jbuilder
   jwt
-  minitest (~> 5.20)
+  minitest (~> 6.0)
   mysql2 (~> 0.5)
   puma (>= 5.0)
   pundit
